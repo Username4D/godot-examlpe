@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://df801di66vmim"]
+
+[ext_resource type="PackedScene" uid="uid://cudehqn1rt1gq" path="res://scenes/pipe.tscn" id="1_b48us"]
+[ext_resource type="PackedScene" uid="uid://c53op1p6gnv6j" path="res://scenes/player.tscn" id="2_mjkpp"]
+
+[node name="viewport" type="Node2D"]
+
+[node name="pipe" parent="." instance=ExtResource("1_b48us")]
+position = Vector2(500, 320)
+
+[node name="pipe2" parent="." instance=ExtResource("1_b48us")]
+position = Vector2(0, 320)
+
+[node name="pipe3" parent="." instance=ExtResource("1_b48us")]
+position = Vector2(1000, 320)
+
+[node name="player" parent="." instance=ExtResource("2_mjkpp")]
+position = Vector2(256, 320)
+
+[node name="score" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
